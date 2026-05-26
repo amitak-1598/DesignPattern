@@ -12,6 +12,11 @@ public class Circle implements Shape {
 		return new Circle(this.color);
 	}
 
+	
+	
+	
+	
+	
 	public void draw() {
 		System.out.println("Drawing a " + color + " circle.");
 	}

@@ -13,5 +13,13 @@ public class PrototypeExample {
 		Shape redCircle = client.createShape();
 		
 		redCircle.draw();
+		
+		Shape rectanglePrototype = new Rectangle("Blue");
+
+        ShapeClient rectangleClient = new ShapeClient(rectanglePrototype);
+
+        Shape clonedRectangle = rectangleClient.createShape();
+
+        clonedRectangle.draw();
 	}
 }
